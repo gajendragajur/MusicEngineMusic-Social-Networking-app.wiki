@@ -68,3 +68,65 @@ Build or assets by type this command in the PowerShell
 Now Click to File menu, open the android project (android folder, not the folder contain index.js)
 
 Sync and Build
+
+
+# MusicEngine ‐ Music Social Networking ios
+
+##Installing dependencies
+You will need Node, Watchman, the React Native command line interface, a JDK, and Android Studio.
+
+While you can use any editor of your choice to develop your app, you will need to install Android Studio in order to set up the necessary tooling to build your React Native app for Android.
+
+##Node & Watchman
+We recommend installing Node and Watchman using [Homebrew](http://brew.sh/). Run the following commands in a Terminal after installing Homebrew:
+!
+
+
+##brew install node
+brew install watchman
+If you have already installed Node on your system, make sure it is Node 12 or newer.
+
+Watchman is a tool by Facebook for watching changes in the filesystem. It is highly recommended you install it for better performance.
+
+##Xcode
+The easiest way to install Xcode is via the Mac App Store. Installing Xcode will also install the iOS Simulator and all the necessary tools to build your iOS app.
+
+If you have already installed Xcode on your system, make sure it is version 10 or newer.
+
+##Command Line Tools
+You will also need to install the Xcode Command Line Tools. Open Xcode, then choose "Preferences..." from the Xcode menu. Go to the Locations panel and install the tools by selecting the most recent version in the Command Line Tools dropdown.
+
+
+[68747470733a2f2f72656163746e61746976652e6465762f6173736574732f696d616765732f47657474696e675374617274656458636f6465436f6d6d616e644c696e65546f6f6c732d38323539626538643361623835373562656332623731393838313633633835302e706e67](https://github.com/user-attachments/assets/ed352c95-f205-4f6f-92c9-6f3ce2c0256a)
+
+Installing an iOS Simulator in Xcode# To install a simulator, open Xcode > Preferences... and select the Components tab. Select a simulator with the corresponding version of iOS you wish to use.
+
+##CocoaPods
+CocoaPods is built with Ruby and it will be installable with the default Ruby available on macOS. You can use a Ruby Version manager, however we recommend that you use the standard Ruby available on macOS unless you know what you're doing.
+
+Using the default Ruby install will require you to use sudo when installing gems. (This is only an issue for the duration of the gem installation, though.)
+
+sudo gem install cocoapods
+
+###Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
+Open Terminal, cd to project file, run this command:
+
+npm install
+
+It should take a while to finish (around 5 minutes).
+
+Use any editor (such as Note editor, Notepad++), to open file engine\app\config\Global.js, and change your API URL:
+
+API_URL: 'https://musicengine.top/api',
+
+to
+
+API_URL: 'https://yoursite.top/api',
+
+Build or assets by type this command in the PowerShell
+
+react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle
+
+Then run react-native run-ios
+
+To start the app, or your can open project by xcode and build as normal app.
