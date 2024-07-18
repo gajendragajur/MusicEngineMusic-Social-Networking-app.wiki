@@ -1,4 +1,5 @@
 # This tutorial is for Windows 10, make sure you have the Windows 10 installed and update to date.
+You Can Build Music Streaming App. https://musicengine.top/  from this. (for learning only)
 
 Welcome to the Music Engine Music  Social Networking app wiki!
 
@@ -27,14 +28,14 @@ Place project file at the Disk C of your computer, the path should like like thi
 
 Hold the Keyboard Shift Button then Right click to project folder (same folder with file index.js), then click Open Shell here.
 
-Screen Shot 2021-02-08 at 01 25 38
+
 <img width="840" alt="107321551-51547580-6ad5-11eb-9188-0afab7b00f0a" src="https://github.com/user-attachments/assets/ddd7eb37-9f19-4279-82f3-02d90db4ccc3">
 
 Now run this command:
 
 `npm install`
 
-Screen Shot 2021-06-01 at 14 48 46
+
 ![120286496-7f5dff80-c2e8-11eb-8937-291294f2ed1b](https://github.com/user-attachments/assets/5c57254f-2a8a-4c41-9b44-19848aae08f1)
 
 
@@ -57,10 +58,10 @@ Build or assets by type this command in the PowerShell
 `npx react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle`
 
 # Now open Android Studio, Install mission Build tool, make sure you selected Build tool version 28, 28.0.0.3 and 29.0.0.2
-Screen Shot 2021-02-09 at 12 55 05
+
 <img width="631" alt="107321933-0be47800-6ad6-11eb-9763-f89cfcd9e12d" src="https://github.com/user-attachments/assets/34a5ac57-48ba-444d-99e2-ca35fee7877b">
 
- Screen Shot 2021-02-09 at 12 56 44
+
 <img width="666" alt="107322042-464e1500-6ad6-11eb-9953-24cb7ea7cb80" src="https://github.com/user-attachments/assets/bb051713-5d1c-4cb4-b67b-5bd750413ccb">
 
 
