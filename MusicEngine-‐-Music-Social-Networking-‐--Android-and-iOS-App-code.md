@@ -72,12 +72,12 @@ Sync and Build
 
 # MusicEngine ‐ Music Social Networking ios
 
-##Installing dependencies
+## Installing dependencies
 You will need Node, Watchman, the React Native command line interface, a JDK, and Android Studio.
 
 While you can use any editor of your choice to develop your app, you will need to install Android Studio in order to set up the necessary tooling to build your React Native app for Android.
 
-##Node & Watchman
+# Node & Watchman
 We recommend installing Node and Watchman using [Homebrew](http://brew.sh/). Run the following commands in a Terminal after installing Homebrew:
 !
 
@@ -88,12 +88,12 @@ If you have already installed Node on your system, make sure it is Node 12 or ne
 
 Watchman is a tool by Facebook for watching changes in the filesystem. It is highly recommended you install it for better performance.
 
-##Xcode
+# Xcode
 The easiest way to install Xcode is via the Mac App Store. Installing Xcode will also install the iOS Simulator and all the necessary tools to build your iOS app.
 
 If you have already installed Xcode on your system, make sure it is version 10 or newer.
 
-##Command Line Tools
+# Command Line Tools
 You will also need to install the Xcode Command Line Tools. Open Xcode, then choose "Preferences..." from the Xcode menu. Go to the Locations panel and install the tools by selecting the most recent version in the Command Line Tools dropdown.
 
 ![68747470733a2f2f72656163746e61746976652e6465762f6173736574732f696d616765732f47657474696e675374617274656458636f6465436f6d6d616e644c696e65546f6f6c732d38323539626538643361623835373562656332623731393838313633633835302e706e67](https://github.com/user-attachments/assets/42709c74-dbd1-487d-9675-d6aa071af235)
@@ -102,14 +102,14 @@ You will also need to install the Xcode Command Line Tools. Open Xcode, then cho
 
 Installing an iOS Simulator in Xcode# To install a simulator, open Xcode > Preferences... and select the Components tab. Select a simulator with the corresponding version of iOS you wish to use.
 
-##CocoaPods
+# CocoaPods
 CocoaPods is built with Ruby and it will be installable with the default Ruby available on macOS. You can use a Ruby Version manager, however we recommend that you use the standard Ruby available on macOS unless you know what you're doing.
 
 Using the default Ruby install will require you to use sudo when installing gems. (This is only an issue for the duration of the gem installation, though.)
 
 ``sudo gem install cocoapods``
 
-###Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
+# Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
 Open Terminal, cd to project file, run this command:
 
 ``npm install``
